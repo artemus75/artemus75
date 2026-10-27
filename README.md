@@ -242,6 +242,16 @@ implementation and failure test at a time.
 
 ---
 
+## 🎵 Beyond Architecture
+
+Outside of cloud and infrastructure engineering, I experiment with
+AI-generated music and creative AI tools.
+
+It's a different kind of engineering playground — less about resilient
+systems and more about exploring what happens when technology meets creativity.
+
+---
+
 ### Connect
 
 📝 **[Medium](https://medium.com/@mmelchers75)**  
