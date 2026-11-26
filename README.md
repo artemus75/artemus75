@@ -1,258 +1,101 @@
-# Hi, I'm Michael 👋
+<p align="center">
+  <img src="assets/hero.svg" alt="Michael Melchers — Architecture. Engineering. Evidence. Cloud Architect." width="100%" />
+</p>
 
-**Cloud Architect | Architecture Engineering | Multi-Cloud · Hybrid · Kubernetes | Exploring AI for Infrastructure & Operations**
+<p align="center">
+  <a href="https://github.com/artemus75/ael-reference-lab"><b>Engineering Lab</b></a> &nbsp;·&nbsp;
+  <a href="https://medium.com/@mmelchers75"><b>Medium</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/michael-melchers-600a44319/"><b>LinkedIn</b></a>
+</p>
 
-I'm a Cloud Architect focused on designing resilient, secure and recoverable
-cloud and hybrid platforms.
+## About me
 
-I use this GitHub profile as an engineering workspace for turning architecture
-decisions into reproducible systems — and for exploring what happens when those
-systems meet real operational constraints and failure scenarios.
+I'm **Michael**, a **Cloud Architect** working with secure, resilient and recoverable cloud and hybrid platforms, primarily in the Microsoft Azure ecosystem.
 
-My current focus spans cloud and infrastructure architecture, Kubernetes,
-platform engineering, resilience engineering and the emerging role of AI and
-agentic systems in infrastructure operations.
-
-### Find my work
-
-🏗️ **[Architecture Engineering Lab](https://github.com/artemus75/ael-reference-lab)** — Reproducible architecture experiments  
-📝 **[Medium](https://medium.com/@mmelchers75)** — Architecture decisions, experiments & lessons learned  
-💼 **[LinkedIn](https://www.linkedin.com/in/michael-melchers-600a44319/)** — Professional background & network  
-
----
-
-## 🏗️ Architecture Engineering Lab
-
-My main engineering project is the **Architecture Engineering Lab**.
-
-It is a hands-on environment for exploring architecture through implementation,
-experimentation and failure testing.
-
-Instead of stopping at architecture diagrams, I use the lab to examine the
-complete lifecycle of an architecture decision:
-
-**Problem → Requirements → Constraints → Options → Decision → Implementation → Validation → Failure → Recovery → Evidence**
-
-The goal is simple:
-
-> Understand not only how an architecture should work, but how it actually
-> behaves when assumptions fail.
-
-Current and evolving areas include:
-
-- Cloud & Hybrid Architecture
-- Kubernetes & Talos Linux
-- Platform Engineering
-- Infrastructure as Code
-- Management Plane & GitOps
-- DNS & Shared Infrastructure Services
-- Resilience & Recovery Engineering
-- AI-assisted Infrastructure Operations
-
-The public reference implementation can be found in
-[`ael-reference-lab`](https://github.com/artemus75/ael-reference-lab).
-
----
-
-## 🧭 How I Think About Architecture
-
-A few principles guide my work:
+My focus is **architecture engineering**: making trade-offs explicit, implementing decisions, testing assumptions and documenting what the evidence actually supports. I am also expanding my work into **AI architecture and agentic systems**, exploring how AI platforms can be designed, integrated, governed and operated responsibly. This is an active engineering and learning focus, not a claim to an established AI Architect role.
 
 > **Architecture before Technology.**  
 > **Problems before Solutions.**  
 > **Principles before Products.**
 
-Architecture, to me, is not primarily about selecting technologies.
+## Selected work
 
-It is about understanding requirements and constraints, making explicit
-trade-offs, documenting decisions and creating systems whose behavior can be
-explained and validated.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/artemus75/ael-reference-lab"><img src="assets/card-lab.svg" width="100%" alt="Architecture Engineering Lab project card" /></a>
+<p>Public reference implementation for architecture experiments, Kubernetes/Talos engineering and operational validation.</p>
+<p><code>Kubernetes</code> <code>Talos</code> <code>GitOps</code> <code>Resilience</code></p>
+<a href="https://github.com/artemus75/ael-reference-lab">Explore the lab</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://medium.com/@mmelchers75"><img src="assets/card-writing.svg" width="100%" alt="Architecture Engineering articles on Medium" /></a>
+<p>Technical writing about architecture decisions, practical experiments, failure scenarios and lessons learned.</p>
+<p><code>Architecture</code> <code>Experiments</code> <code>Writing</code></p>
+<a href="https://medium.com/@mmelchers75">Read on Medium</a>
+</td>
+</tr>
+</table>
 
-That means architecture should leave evidence.
+<sub>Public examples are curated; private lab configurations and internal material are not published here.</sub>
 
-Not just diagrams.
+## Engineering approach
 
----
+<p align="center"><img src="assets/method.svg" width="100%" alt="Frame, decide, implement, validate, break and recover, gather evidence, learn" /></p>
 
-## ☁️ Cloud & Platform Engineering
+I want to understand not only **how a system should work**, but **how it behaves when assumptions fail**. A design is stronger when its constraints, failure modes, recovery paths and limitations can be explained and tested.
 
-My professional background is primarily in cloud and infrastructure
-architecture, with a strong focus on Microsoft Azure and hybrid environments.
+## Technical landscape
 
-Areas I work with include:
+A selection of technologies and disciplines I work with or investigate:
 
-- Azure architecture and cloud foundations
-- Multi-cloud and hybrid architecture
-- Landing zones and governance
-- Identity and access architecture
-- Network architecture
-- Kubernetes and container platforms
-- Infrastructure as Code
-- Platform engineering
-- Resilience, disaster recovery and business continuity
-- Architecture governance and technical decision-making
+| Domain | Focus |
+|:--|:--|
+| **Cloud & Hybrid** | Azure · Landing Zones · Governance · Entra ID · Networking |
+| **Cloud Native** | Kubernetes · Talos Linux · Cilium · Traefik · Flux |
+| **Infrastructure as Code** | OpenTofu · Terraform · Bicep · GitOps |
+| **Infrastructure Platforms** | Linux · Proxmox · Containers · DNS |
+| **Architecture & Operations** | Resilience · Disaster Recovery · Security · Recovery Testing |
+| **AI Architecture & Platforms** | Azure AI · Agentic Systems · Agent Orchestration · Identity · Governance · Evaluation |
 
-In the lab, I deliberately work beyond a single cloud provider to explore
-architecture principles that remain useful across platforms.
+<p align="center">
+  <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat-square" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square" />
+  <img alt="Talos Linux" src="https://img.shields.io/badge/Talos_Linux-25394B?style=flat-square" />
+  <img alt="OpenTofu" src="https://img.shields.io/badge/OpenTofu-5D75A4?style=flat-square" />
+  <img alt="GitOps" src="https://img.shields.io/badge/GitOps-238A82?style=flat-square" />
+  <img alt="AI Architecture" src="https://img.shields.io/badge/AI_Architecture-3C7194?style=flat-square" />
+  <img alt="Architecture Engineering" src="https://img.shields.io/badge/Architecture_Engineering-176B67?style=flat-square" />
+</p>
 
----
+## Exploring AI architecture & agentic systems
 
-## 🤖 Exploring AI & Agentic Infrastructure Operations
+I'm exploring how to design **AI-enabled platforms** and **agentic systems** as reliable parts of cloud and hybrid environments. Current architecture questions include:
 
-One of my current areas of exploration is the intersection of **AI and
-infrastructure engineering**.
+- **Platform foundations:** service boundaries, connectivity, deployment and operational models for AI workloads.
+- **Agent architectures:** orchestration, tool integration, context boundaries and controlled workflows.
+- **Identity & governance:** workload identities, least privilege, policy enforcement and auditable actions.
+- **Reliability & evaluation:** observability, quality assessment, failure handling and human approval paths.
+- **Infrastructure operations:** AI-assisted architecture reasoning, troubleshooting, drift analysis and automation.
 
-I'm particularly interested in how AI and agentic systems can support:
+These are areas of active investigation and practical learning. My emphasis is on **evidence, traceability, security and human oversight** — not autonomy for its own sake.
 
-- infrastructure analysis
-- operational troubleshooting
-- architecture reasoning
-- configuration and drift analysis
-- incident investigation
-- documentation
-- controlled infrastructure automation
+## Writing meets engineering
 
-The goal is not autonomous infrastructure for its own sake.
+**[Medium](https://medium.com/@mmelchers75)** explains the **why** — context, decisions, trade-offs and lessons learned. **[GitHub](https://github.com/artemus75)** provides the **how** — code, reference implementations and reproducible engineering artifacts.
 
-I'm interested in systems where AI can gather evidence, reason about possible
-actions and propose changes while important decisions remain observable,
-reviewable and subject to human approval.
+Together, they connect architecture reasoning with practical evidence.
 
-This is an active learning and engineering area for me.
+## Beyond engineering
 
----
-
-## 🔬 What You'll Find Here
-
-This GitHub profile is gradually becoming the public engineering layer behind
-that work.
-
-Expect to find:
-
-- reference architectures
-- Infrastructure as Code
-- Kubernetes and Talos experiments
-- architecture decision examples
-- reproducible labs
-- failure and recovery experiments
-- engineering documentation
-- selected tools and automation
-- experiments around AI-assisted infrastructure operations
-
-Not everything from my internal lab is published.
-
-Public repositories contain curated and sanitized implementations that can be
-shared, examined and reproduced safely.
+Outside infrastructure engineering, I enjoy experimenting with **AI-generated music** and creative AI tools — a different intersection of technology and creativity.
 
 ---
 
-## 🧰 Technologies
+<p align="center">
+  <a href="https://medium.com/@mmelchers75">Medium</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/michael-melchers-600a44319/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/artemus75">GitHub</a>
+</p>
 
-**Cloud & Architecture**
-
-Azure · Hybrid Cloud · Multi-Cloud · Cloud Architecture · Landing Zones
-
-**Cloud Native**
-
-Kubernetes · Talos Linux · Cilium · Traefik · Flux
-
-**Infrastructure as Code & Automation**
-
-OpenTofu · Terraform · Bicep · Ansible · GitOps
-
-**Platforms & Infrastructure**
-
-Proxmox · Linux · Containers · Networking · DNS
-
-**Architecture & Operations**
-
-Resilience Engineering · Disaster Recovery · Governance
-
-**Currently Exploring**
-
-Agentic AI · AI-assisted Operations · AI Infrastructure · Architecture
-Automation
-
----
-
-## ✍️ Architecture Engineering in Writing
-
-Code shows **how** something was implemented.
-
-The articles behind this work explore **why** it was designed that way,
-which alternatives were considered, what failed, how the system recovered,
-and what the experiment actually proved.
-
-I document many of the Architecture Engineering Lab experiments on Medium:
-
-👉 **[Read my Architecture Engineering articles on Medium](https://medium.com/@mmelchers75)**
-
-Topics include:
-
-- Cloud & Infrastructure Architecture
-- Kubernetes & Talos Linux
-- Infrastructure as Code
-- Platform Engineering
-- Resilience & Recovery Engineering
-- Architecture Decisions & Trade-offs
-- Failure Testing
-- Emerging Infrastructure Technologies
-
-Many projects therefore have two complementary views:
-
-**Medium → Architecture, reasoning & lessons learned**  
-**GitHub → Code, implementation & reproducible evidence**
-
-Together they document the engineering process:
-
-**Problem → Decision → Implementation → Failure → Recovery → Evidence → Lessons Learned**
-
----
-
-## 🚧 Currently Working On
-
-### Architecture Engineering Lab
-
-Building the lab into a reproducible environment for architecture experiments
-and operational validation.
-
-### DNS as Shared Infrastructure
-
-Engineering redundant DNS as an independent infrastructure service and
-exploring its lifecycle, failure domains and recovery characteristics.
-
-### Agentic Infrastructure Operations
-
-Exploring how AI agents can safely assist infrastructure operations using
-evidence, controlled actions and human approval.
-
----
-
-## 📐 The Bigger Idea
-
-Modern infrastructure gives us an enormous number of technologies.
-
-The difficult part is not learning another product.
-
-The difficult part is making good architecture decisions when requirements,
-constraints, failure modes and technologies interact.
-
-That's what I'm trying to understand better — one architecture decision,
-implementation and failure test at a time.
-
----
-
-## 🎵 Beyond Architecture
-
-Outside of cloud and infrastructure engineering, I experiment with
-AI-generated music and creative AI tools.
-
-It's a different kind of engineering playground — less about resilient
-systems and more about exploring what happens when technology meets creativity.
-
----
-
-### Connect
-
-📝 **[Medium](https://medium.com/@mmelchers75)**  
-💼 **[LinkedIn](https://www.linkedin.com/in/michael-melchers-600a44319/)**
+<p align="center"><sub>Design · Implement · Validate · Recover · Prove</sub></p>

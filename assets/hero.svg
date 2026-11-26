@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img">
+<title>Michael Melchers — Architecture. Engineering. Evidence.</title>
+<rect width="1200" height="360" rx="18" fill="#101C2A"/>
+<path d="M0 315H1200M0 265H1200M0 215H1200" stroke="#203548" opacity=".5"/>
+<text x="65" y="56" fill="#65D4C8" font-size="17" font-family="DejaVu Sans,Arial,sans-serif" letter-spacing="2">MICHAEL MELCHERS  /  CLOUD ARCHITECT</text>
+<text x="65" y="140" fill="#F3F8FB" font-size="49" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Architecture.</text>
+<text x="65" y="198" fill="#F3F8FB" font-size="49" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Engineering. <tspan fill="#65D4C8">Evidence.</tspan></text>
+<text x="65" y="251" fill="#A9C0D0" font-size="20" font-family="DejaVu Sans,Arial,sans-serif">Cloud &amp; Hybrid  ·  Kubernetes  ·  AI Architecture  ·  Resilience</text>
+<path d="M65 281H645" stroke="#36566A"/>
+<text x="65" y="317" fill="#65D4C8" font-size="17" font-family="DejaVu Sans,Arial,sans-serif">Design  →  Implement  →  Validate  →  Recover  →  Prove</text>
+<g fill="none" stroke="#426A7B" stroke-width="2"><path d="M770 135L860 76L952 135L1050 75M770 135L860 222L952 135L1060 230M860 76L952 135M860 222L952 135M1050 75L1060 230"/></g>
+<g fill="#172B3C" stroke="#65D4C8" stroke-width="2"><rect x="750" y="115" width="40" height="40" rx="8"/><rect x="840" y="56" width="40" height="40" rx="8"/><rect x="840" y="202" width="40" height="40" rx="8"/><rect x="932" y="115" width="40" height="40" rx="8"/><rect x="1030" y="55" width="40" height="40" rx="8"/><rect x="1040" y="210" width="40" height="40" rx="8"/></g>
+<g fill="#65D4C8"><circle cx="770" cy="135" r="4"/><circle cx="860" cy="76" r="4"/><circle cx="860" cy="222" r="4"/><circle cx="952" cy="135" r="4"/><circle cx="1050" cy="75" r="4"/><circle cx="1060" cy="230" r="4"/></g>
+</svg>
